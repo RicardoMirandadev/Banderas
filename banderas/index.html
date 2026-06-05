@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>banderas</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="./script.js"></script>
+  </head>
+  <body class="bg-gray-50">
+    <nav
+      class="h-24 flex items-center justify-between px-5 shadow-sm md:px-15 dark:bg-[#2b3743] dark:text-gray-300"
+    >
+      <p class="font-bold text-lg">Where in the world?</p>
+      <button id="darkmode" class="flex items-center gap-2">
+        🌙 Dark Mode
+      </button>
+    </nav>
+
+    <main class="bg-gray-100 pt-5 px-5 dark:bg-[#202d36] dark:text-gray-300">
+      <section
+        class="flex flex-col gap-4 mb-5 md:flex-row justify-between md:px-15 md:py-7"
+      >
+        <input
+          class="bg-white px-7 py-4 shadow-md rounded-md w-full md:w-100 dark:bg-[#2b3743] dark:text-gray-300"
+          type="text"
+          placeholder="Search for a country..."
+        />
+
+        <select
+          id="select-region"
+          class="bg-white p-4 shadow-md rounded-md w-52 dark:bg-[#2b3743] dark:text-gray-300"
+          name="region">
+          <option value="">Filtrar por región</option>
+        </select>
+      </section>
+
+      <div
+        id="paisesContainer"
+        class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10 px-5 md:px-15"
+      ></div>
+
+      <!--  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10 px-5 md:px-15">
+    <article class="bg-white rounded-lg shadow-md overflow-hidden border border-gray-100 hover:scale-105 transition-transform cursor-pointer">
+      <img src="https://flagcdn.com/de.svg" alt="Bandera de Alemania" class="w-full h-40 object-cover">
+      <div class="p-6 text-gray-800">
+        <h2 class="text-xl font-extrabold mb-4">Germany</h2>
+        <ul class="text-sm space-y-2">
+          <li><strong>Población:</strong> 83,240,525</li>
+          <li><strong>Región:</strong> Europe</li>
+          <li><strong>Capital:</strong> Berlin</li>
+        </ul>
+      </div>
+    </article>
+    <article class="bg-white rounded-lg shadow-md overflow-hidden border border-gray-100 hover:scale-105 transition-transform cursor-pointer">
+      <img src="https://flagcdn.com/us.svg" alt="Bandera de USA" class="w-full h-40 object-cover">
+      <div class="p-6 text-gray-800">
+        <h2 class="text-xl font-extrabold mb-4">United States of America</h2>
+        <ul class="text-sm space-y-2">
+          <li><strong>Población:</strong> 329,484,123</li>
+          <li><strong>Región:</strong> Americas</li>
+          <li><strong>Capital:</strong> Washington, D.C.</li>
+        </ul>
+      </div>
+    </article>
+   </div> -->
+    </main>
+  </body>
+</html>
